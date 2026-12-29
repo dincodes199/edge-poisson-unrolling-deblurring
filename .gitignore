@@ -1,0 +1,6 @@
+checkpoints/
+data/
+results_syn/
+results_real/
+__pycache__/
+*.pyc
